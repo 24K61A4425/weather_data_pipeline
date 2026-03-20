@@ -1,0 +1,4 @@
+city,temperature,windspeed,winddirection,timestamp
+Delhi,17.5,4.0,117,2026-03-20 07:51:53.073592
+Mumbai,25.9,4.3,48,2026-03-20 07:51:54.280663
+Chennai,25.9,3.9,236,2026-03-20 07:51:55.310564
